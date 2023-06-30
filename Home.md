@@ -92,3 +92,16 @@ int main() {
     return 0;
 }
 ```
+
+### Unit Test
+
+only one unit test that can be done since the code are so short.
+i use the google test framework in my visual studio to test it.
+
+* Result of test
+
+![Screenshot 2023-07-01 034432](https://github.com/abhinnaya5/UnitTestSolution/assets/95295376/5417ecef-b56c-4408-ba62-dd96ca93afd3)
+
+* Explanation
+
+here i use to test if the input arrays and the desired target is correct, then the result will be satisfied, and it successfully passed
