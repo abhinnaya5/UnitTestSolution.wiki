@@ -37,3 +37,10 @@ The given problem asks us to find the index of the target element in the given r
     The space complexity of both approaches is O(1) as we are not using any extra space to store any intermediate results.
 
 
+
+### Code
+
+
+![Screenshot 2023-07-01 031941](https://github.com/abhinnaya5/UnitTestSolution/assets/95295376/934dcb36-309c-4965-bece-dcce6d365281)
+
+
