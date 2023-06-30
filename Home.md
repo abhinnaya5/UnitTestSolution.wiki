@@ -1,5 +1,28 @@
 # Unit Testing Neetcode solution no. 25
 # Search in Rotated search array
 ## Problem
+![Screenshot 2023-07-01 020039](https://github.com/abhinnaya5/UnitTestSolution/assets/95295376/1dd1fe18-5338-44e4-bd63-ffaf9c55a0b5)
+![Screenshot 2023-07-01 020204](https://github.com/abhinnaya5/UnitTestSolution/assets/95295376/adc9d46a-c348-43d2-9e12-ed32e635207c)
+
+![Screenshot 2023-07-01 020240](https://github.com/abhinnaya5/UnitTestSolution/assets/95295376/d5cf0a67-2bc0-4fe0-a2c4-041de0080452)
+
+## Solution
+### intuition :
+The given problem asks us to find the index of the target element in the given rotated sorted array.
+
+### Approach : 
+
+
+* The Binary search approach is based on the fact that a rotated sorted array can be divided into two sorted arrays.
+
+    1. The approach starts with finding the mid element and compares it with the target element.
+    2. If they are equal, it returns the mid index. If the left half of the array is sorted, then it checks if the target lies between the start and      the mid, and updates the end pointer accordingly.
+    3. Otherwise, it checks if the target lies between mid and end, and updates the start pointer accordingly.
+    4. If the right half of the array is sorted, then it checks if the target lies between mid and end, and updates the start pointer accordingly.
+    5. Otherwise, it checks if the target lies between start and mid, and updates the end pointer accordingly.
+    6. This process continues until the target element is found, or the start pointer becomes greater than the end pointer, in which case it returns -1.
+    7. This approach has a time complexity of O(log n).
+
+
 
 
