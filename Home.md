@@ -89,12 +89,6 @@ int main() {
     std::cout << "Target index: " << result << std::endl;
 
     return 0;
-}
-
-
-## Unit Test
-
-i try to unit test the code, and due to the short code, i only can do only 1 test
-
+}```
 
 
