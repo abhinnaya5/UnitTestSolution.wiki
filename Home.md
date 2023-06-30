@@ -15,14 +15,28 @@ The given problem asks us to find the index of the target element in the given r
 
 * The Binary search approach is based on the fact that a rotated sorted array can be divided into two sorted arrays.
 
-    1. The approach starts with finding the mid element and compares it with the target element.
-    2. If they are equal, it returns the mid index. If the left half of the array is sorted, then it checks if the target lies between the start and      the mid, and updates the end pointer accordingly.
-    3. Otherwise, it checks if the target lies between mid and end, and updates the start pointer accordingly.
-    4. If the right half of the array is sorted, then it checks if the target lies between mid and end, and updates the start pointer accordingly.
-    5. Otherwise, it checks if the target lies between start and mid, and updates the end pointer accordingly.
-    6. This process continues until the target element is found, or the start pointer becomes greater than the end pointer, in which case it returns -1.
-    7. This approach has a time complexity of O(log n).
+
+1. The approach starts with finding the mid element and compares it with the target element.
+2. If they are equal, it returns the mid index. If the left half of the array is sorted, then it checks if the target lies between the start and the mid, and updates the end pointer accordingly.
+3. Otherwise, it checks if the target lies between mid and end, and updates the start pointer accordingly.
+4. If the right half of the array is sorted, then it checks if the target lies between mid and end, and updates the start pointer accordingly.
+5. Otherwise, it checks if the target lies between start and mid, and updates the end pointer accordingly.
+6. This process continues until the target element is found, or the start pointer becomes greater than the end pointer, in which case it returns -1.
+7. This approach has a time complexity of O(log n).
 
 
+### Complexity : 
+
+
+
+   *  Time Complexity:
+        1. The time complexity of the Brute force approach is O(n), where n is the size of the input array.
+        2. The time complexity of the Binary search approach is O(log n), where n is the size of the input array.
+
+   *  Space Complexity:
+    The space complexity of both approaches is O(1) as we are not using any extra space to store any intermediate results.
+
+
+``
 
 
