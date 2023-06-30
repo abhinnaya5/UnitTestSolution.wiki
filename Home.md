@@ -89,5 +89,5 @@ int main() {
     std::cout << "Target index: " << result << std::endl;
 
     return 0;
-}```
+}
 
