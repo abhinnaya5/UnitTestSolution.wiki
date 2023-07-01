@@ -108,3 +108,8 @@ TEST(SearchTest, FindTargetInRotatedArray) {
 ```
 so in this unit test code, i link a reference to my solution code by including the path to the code directory, and then i make a test
 of the search to find the target rotated array
+
+
+## UI Test binary search rotated array
+
+so in here i add an html file to the solution_ui code, to display the simple ui to this code
