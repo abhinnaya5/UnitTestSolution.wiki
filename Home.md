@@ -93,3 +93,18 @@ i use the google test framework in my visual studio to test it.
 * Explanation
 
 here i use to test if the input arrays and the desired target is correct, then the result will be satisfied, and it successfully passed
+```
+#include "pch.h"
+#include "C:\Users\User\source\repos\Neetcode25_Solution\Solution.cpp"
+
+TEST(SearchTest, FindTargetInRotatedArray) {
+    std::vector<int> nums = { 4, 5, 6, 7, 0, 1, 2 };
+    int target = 0;
+
+    int result = search(nums, target);
+
+    EXPECT_EQ(result, 4);
+}
+```
+so in this unit test code, i link a reference to my solution code by including the path to the code directory, and then i make a test
+of the search to find the target rotated array
